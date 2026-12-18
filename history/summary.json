@@ -4,54 +4,60 @@
     "url": "https://api.makeshapes.com/v3/health",
     "icon": "https://ms.makeshapes.com/favicon.ico",
     "slug": "api-apiv2",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 636,
-    "timeDay": 635,
-    "timeWeek": 601,
-    "timeMonth": 606,
-    "timeYear": 636,
-    "dailyMinutesDown": {}
+    "time": 635,
+    "timeDay": 557,
+    "timeWeek": 586,
+    "timeMonth": 601,
+    "timeYear": 635,
+    "dailyMinutesDown": {
+      "2026-12-18": 1
+    }
   },
   {
     "name": "YJS (collab)",
     "url": "https://yjs.prod.makeshapes.com/v3/health",
     "icon": "https://ms.makeshapes.com/favicon.ico",
     "slug": "yjs-collab",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 622,
-    "timeDay": 644,
-    "timeWeek": 581,
-    "timeMonth": 596,
+    "timeDay": 557,
+    "timeWeek": 567,
+    "timeMonth": 592,
     "timeYear": 622,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-18": 0
+    }
   },
   {
     "name": "Socket.IO (sessions)",
     "url": "https://socketio.prod.makeshapes.com/health",
     "icon": "https://ms.makeshapes.com/favicon.ico",
     "slug": "socket-io-sessions",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 621,
-    "timeDay": 608,
-    "timeWeek": 765,
-    "timeMonth": 626,
-    "timeYear": 621,
-    "dailyMinutesDown": {}
+    "time": 620,
+    "timeDay": 531,
+    "timeWeek": 726,
+    "timeMonth": 621,
+    "timeYear": 620,
+    "dailyMinutesDown": {
+      "2026-12-18": 0
+    }
   },
   {
     "name": "Experience (app)",
