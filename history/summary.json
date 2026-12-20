@@ -4,19 +4,20 @@
     "url": "https://api.makeshapes.com/v3/health",
     "icon": "https://ms.makeshapes.com/favicon.ico",
     "slug": "api-apiv2",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "100.00%",
     "time": 636,
-    "timeDay": 610,
-    "timeWeek": 615,
-    "timeMonth": 607,
+    "timeDay": 636,
+    "timeWeek": 620,
+    "timeMonth": 609,
     "timeYear": 636,
     "dailyMinutesDown": {
-      "2026-12-18": 6
+      "2026-12-18": 6,
+      "2026-12-20": 1
     }
   },
   {
@@ -24,19 +25,20 @@
     "url": "https://yjs.prod.makeshapes.com/v3/health",
     "icon": "https://ms.makeshapes.com/favicon.ico",
     "slug": "yjs-collab",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "99.94%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 622,
-    "timeDay": 621,
-    "timeWeek": 598,
+    "timeDay": 618,
+    "timeWeek": 600,
     "timeMonth": 596,
     "timeYear": 622,
     "dailyMinutesDown": {
-      "2026-12-18": 6
+      "2026-12-18": 6,
+      "2026-12-20": 0
     }
   },
   {
@@ -44,19 +46,20 @@
     "url": "https://socketio.prod.makeshapes.com/health",
     "icon": "https://ms.makeshapes.com/favicon.ico",
     "slug": "socket-io-sessions",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "99.94%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 620,
-    "timeDay": 603,
-    "timeWeek": 743,
-    "timeMonth": 625,
+    "timeDay": 595,
+    "timeWeek": 727,
+    "timeMonth": 624,
     "timeYear": 620,
     "dailyMinutesDown": {
-      "2026-12-18": 6
+      "2026-12-18": 6,
+      "2026-12-20": 0
     }
   },
   {
