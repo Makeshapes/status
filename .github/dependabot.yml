@@ -1,0 +1,16 @@
+version: 2
+updates:
+  # Our workflows pin every action to a commit SHA. GitHub doesn't raise security
+  # alerts for SHA-pinned actions, so this is what keeps them current.
+  # One grouped PR a month, to keep the noise down.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
+    commit-message:
+      prefix: "chore"
+      include: "scope"
